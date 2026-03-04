@@ -1,0 +1,1 @@
+print("This is normal2.py")
